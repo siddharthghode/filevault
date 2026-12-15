@@ -11,6 +11,7 @@ import {
 import { Link } from "react-router-dom";
 
 import { useAuth } from "@/app/AuthContext";
+import NeonGlyphs from "@/components/NeonGlyphs";
 import { Button } from "@/components/ui/button";
 
 const FEATURES = [
@@ -93,7 +94,29 @@ export function LandingPage() {
 
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-slate-100 bg-gradient-to-b from-slate-50 via-white to-white">
-        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+        <div className="pointer-events-none absolute inset-0">
+          <NeonGlyphs
+            colors={["#4f46e5", "#06b6d4", "#7c3aed", "#0284c7", "#6366f1"]}
+            cellSize={16}
+            depth={12}
+            tilt={25}
+            turn={0}
+            perspective={60}
+            sway={0.5}
+            density={0.1}
+            speed={0.15}
+            trails={0.25}
+            glow={0.5}
+            scramble={0.5}
+            fade={0.75}
+            aberration={0.35}
+            opacity={0.35}
+            lightMode={true}
+            mouseInteraction={true}
+            burstOnClick={true}
+          />
+        </div>
+        <div className="relative z-10 mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
           <div className="mx-auto max-w-3xl text-center">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3.5 py-1 text-xs font-medium text-indigo-700">
               <Sparkles className="h-3.5 w-3.5" />
